@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar — 758 accounted, 198 ranked, expanding-window Brier 0.184 / AUC 0.758</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="dot"></span>TOKEN RADAR</div>
+  <h1 id="headline">Every protocol accounted for. The pre-token ones, ranked.</h1>
+  <p id="subline"></p>
+  <div id="strip"></div>
+</header>
+<main>
+  <section id="controls">
+    <input id="q" type="search" placeholder="Search name or slug…" aria-label="Search">
+    <select id="cat" aria-label="Category"></select>
+    <select id="chain" aria-label="Chain"></select>
+    <label class="chk"><input id="watchOnly" type="checkbox"> Watchlist only (40)</label>
+    <label class="chk"><input id="oddsOnly" type="checkbox"> Odds ≥ 50%</label>
+    <span id="count"></span>
+  </section>
+  <div id="layout">
+    <section id="boardWrap">
+      <table id="board">
+        <thead><tr>
+          <th data-k="0">#</th><th data-k="2">Protocol</th><th data-k="3">Category</th>
+          <th data-k="5" class="num">TVL</th><th data-k="6" class="num">7d</th>
+          <th data-k="9" class="num">×TVL</th><th data-k="8" class="num">Implied value</th>
+          <th data-k="10" class="num">Launch odds</th>
+        </tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </section>
+    <aside id="detail"></aside>
+  </div>
+  <section id="model"></section>
+</main>
+<footer id="foot"></footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
