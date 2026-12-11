@@ -1,0 +1,9 @@
+{
+  "name": "token-radar-r4",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Token launch radar: 758 protocols accounted, 198 pre-token ranked, walk-forward validated odds.",
+  "scripts": { "start": "node main.ts" },
+  "engines": { "node": ">=22.18" }
+}
